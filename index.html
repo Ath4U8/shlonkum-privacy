@@ -1,8 +1,8 @@
 سياسة الخصوصية – شلونكم چات
 
-آخر تحديث: 20 كانون الأول (ديسمبر) 2026 · المطوِّر: Atheer Sami
+آخر تحديث: 1 كانون الثاني (يناير) 2027 · المطوِّر: Atheer Sami
 
-توضح هذه الصفحة ما يجمعه تطبيق «شلونكم چات» من بيانات، وولماذا، وكيف تتحكم بها. باستخدامك التطبيق فإنك توافق على ما ورد هنا.
+توضح هذه الصفحة ما يجمعه تطبيق «شلونكم چات» من بيانات، ولماذا، وكيف تتحكم بها. باستخدامك التطبيق فإنك توافق على ما ورد هنا.
 
 1. البيانات التي نجمعها
 
@@ -16,7 +16,7 @@
 
 الرسائل الصوتية: إذا سجّلت رسالة صوتية يطلب التطبيق إذن الميكروفون، ولا يسجّل إلا أثناء ضغطك على زر التسجيل داخل المحادثة. يُرسَل التسجيل إلى من تراسله ويُخزَّن مثل بقية المرفقات، ولا يُسجَّل شيء في الخلفية.
 
-المكالمات الصوتية: عند إجراء مكالمة يُطلب إذن الميكروفون ويعمل فقط طوال المكالمة. الصوت ينتقل مباشرة بين الهاتفين (WebRTC) ولا يُسجَّل ولا يُخزَّن على أي خادم. تُستخدم خوادم STUN من جوجل فقط لإنشاء الاتصال، ويُخزَّن على الخادم وصف المكالمة فقط (الطرفان والحالة ومدة الرنين) لإدارة حالة الاتصال والإشعارات. وقد تظهر إشعارات المكالمات الواردة بملء الشاشة على قناة إشعار مخصصة.
+المكالمات الصوتية: عند إجراء مكالمة يُطلب إذن الميكروفون ويعمل فقط طوال المكالمة. الصوت مشفَّر (WebRTC) وينتقل مباشرة بين الهاتفين متى أمكن، وقد يمر عبر خادم ترحيل TURN تابع لـCloudflare عند تعذر الاتصال المباشر؛ وفي الحالتين لا يُسجَّل الصوت ولا يُخزَّن. تُستخدم خوادم STUN من جوجل وCloudflare لإنشاء الاتصال، ويُخزَّن على الخادم وصف المكالمة وإشارات الاتصال وحالته فقط (الطرفان والحالة ومدة الرنين) لإدارة الاتصال والإشعارات. وقد تظهر إشعارات المكالمات الواردة بملء الشاشة على قناة إشعار مخصصة.
 
 العلاقات والنشاط: قائمة الأصدقاء، والمجموعات التي تنتمي إليها، وتحديات الألعاب وحركاتها، وقائمة من حظرتهم.
 
@@ -26,9 +26,9 @@
 
 معرِّف الجهاز: عند إنشاء حساب جديد يرسل التطبيق معرِّف أندرويد الخاص بهاتفك (Android ID). نحفظه على الخادم بعد تحويله إلى بصمة مشفّرة (SHA-256) ولا نحفظ المعرِّف الأصلي، ونستخدمه فقط لتحديد عدد الحسابات الجديدة لكل هاتف (3 حسابات) ولمنع إساءة الاستخدام.
 
-المساعد الذكي 🧝: عند محادثة «مساعد شلونكم الشخصي» تُرسََل رسالتك عبر وسيط Cloudflare إلى خدمة ذكاء اصطناعي خارجية (Groq, Inc. — الولايات المتحدة) لتوليد الرد، ولا تُرسََل إليها إلا نص رسالتك. سجل محادثات المساعد يُحفََظ على هاتفك فقط ويُحذََف تلقائياً بعد 24 ساعة ولا يُخزَّن على الخادم، ويُحفََظ على الخادم عدّاد يومي لفرض حد الرسائل اليومي (10 رسائل) دون حفظ نصوصها.
+المساعد الذكي 🧝: عند محادثة «مساعد شلونكم الشخصي» تُرسََل رسالتك وآخر 6 رسائل من سجل محادثتك مع المساعد عبر وسيط Cloudflare إلى خدمة ذكاء اصطناعي خارجية (Groq, Inc. — الولايات المتحدة) لتوليد الرد. سجل محادثات المساعد يُحفََظ على هاتفك فقط ويُحذََف تلقائياً بعد 24 ساعة ولا يُخزَّن على الخادم، ويُحفََظ على الخادم عدّاد يومي لفرض حد الرسائل اليومي (10 رسائل) دون حفظ نصوصها.
 
-أدوات الخدمات: بعض الأدوات ترسل طلباً لخدمة خارجية لجلب النتيجة فقط: الترجمة (ترسل النص إلى خدمة الترجمة من Google)، الطقس (ترسل الإحداثيات إلى Open-Meteo)، اسم المدينة (BigDataCloud)، وأسعار الصرف (open.er-api.com). لا نرسل إليها هويتك أو محادثاتك أو جهات اتصالك.
+أدوات الخدمات: بعض الأدوات ترسل طلباً لخدمة خارجية لجلب النتيجة فقط: الترجمة (ترسل النص إلى خدمة الترجمة من Google)، الطقس (ترسل الإحداثيات إلى Open-Meteo)، اسم المدينة (BigDataCloud)، وأسعار الصرف (open.er-api.com). لا نرسل إليها هويتك أو محادثاتك أو جهات اتصالك. وعند إرسال رابط فيديو YouTube في محادثة تُحمَّل صورته المصغرة من خوادم YouTube (i.ytimg.com) لعرض معاينة الرابط، وقد تستلم Google عندها عنوان IP الخاص بجهازك.
 
 الإعلانات: يعرض التطبيق إعلانات عبر Google AdMob داخل جميع الألعاب، وإعلاناً بينياً عند الخروج من بعض الشاشات. قبل عرض الإعلانات قد تظهر نافذة موافقة (UMP) تتيح لك تحديد خيارات الإعلانات وفق لائحة GDPR الأوروبية، ويمكنك تغيير اختيارك في أي وقت من قائمة التطبيق ← «خيارات خصوصية الإعلانات». تجمع Google وشركاؤها معلومات الجهاز ومعرِّف الإعلانات (Advertising ID) وعنوان IP وتفاعلك مع الإعلان لعرض الإعلانات وقياس أدائها ومنع الاحتيال، وفق سياسة Google للإعلانات. يمكنك إعادة ضبط معرِّف الإعلانات أو إيقاف تخصيص الإعلانات من إعدادات هاتفك (الإعدادات ← Google ← الإعلانات).
 
@@ -38,7 +38,7 @@
 
 تشغيل التطبيق: تسجيل الدخول، وإرسال الرسائل واستلامها، وعرض الأصدقاء والمجموعات والألعاب، واسترداد الحساب.
 
-إرسال إشعارات الرسائل الجديدة والمكالمات الواردة. لا يحتوي إشعار الرسالة على نص الرسالة.
+إرسال إشعارات الرسائل الجديدة والمكالمات الواردة عبر Firebase Cloud Messaging. عنوان الإشعار اسم المرسل (واسم المجموعة في إشعارات المجموعات)، وبياناته رقمه الشخصي ومعرّف المجموعة عند الحاجة؛ لا يحتوي الإشعار على نص الرسالة.
 
 حماية المستخدمين: مراجعة البلاغات، وحظر الحسابات المخالفة، وتحديد عدد الحسابات لكل هاتف، ومنع إساءة الاستخدام.
 
@@ -56,9 +56,9 @@
 
 الرسائل محميّة بقواعد وصول على الخادم بحيث لا يستطيع مستخدمو التطبيق الآخرون الاطلاع على محادثاتك. الرسائل غير مشفّرة من طرف إلى طرف، ولذلك يستطيع مشغّل الخدمة تقنياً الوصول إليها من لوحة إدارة قاعدة البيانات، ولا نفعل ذلك إلا عند الضرورة (مثل مراجعة بلاغ أو التزام قانوني).
 
-الصور والملفات: تُخزََن الصور والملفات المرسلة على عناوين ويب، ومن يملك الرابط الدقيق لأي منها يستطيع فتحه دون تسجيل دخول. لا تُرسل في المحادثات صوراً أو ملفات لا تريد أن يطّلع عليها غيرك.
+الصور والملفات: تُخزََن الوسائط والملفات المرسلة في حاويات تخزين خاصة، ولا تُفتح إلا بروابط موقعة قصيرة العمر (10 دقائق) تُمنح لأطراف المحادثة أو أعضاء المجموعة. الوسائط ليست مشفَّرة من طرف إلى طرف، ويستطيع مشغّل الخدمة تقنياً الوصول إليها عند الضرورة كما في الرسائل.
 
-المكالمات الصوتية: الصوت ينتقل مباشرة بين الهاتفين ولا يمر بأي خادم تابع لنا ولا يُسجَّل؛ لا يمكن لأحد — بما في ذلك مدير الخدمة — سماع محتوى المكالمة.
+المكالمات الصوتية: الصوت مشفَّر بـWebRTC وينتقل مباشرة بين الهاتفين أو عبر خادم ترحيل TURN عند الحاجة، ولا يُسجَّل؛ لا يمكن لأحد — بما في ذلك مدير الخدمة — سماع محتوى المكالمة.
 
 5. المحتوى والإبلاغ والحظر
 
@@ -76,13 +76,13 @@
 
 تحديات الألعاب الخاصة بك، وقوائم الحظر، وأجهزتك المسجَّلة للإشعارات، وبصمة جهازك المرتبطة بحسابك.
 
-ما قد يبقى: الصور والملفات التي رفعَتَها قد تبقى في التخزين مدة محدودة بعد حذف الحساب، ويمكنك طلب إزالتها بمراسلتنا. وتُحفظ البلاغات المقدَّمة بحقك أو منك كدليل لحماية المستخدمين.
+ما قد يبقى مؤقتاً بعد حذف الحساب: الصور والملفات التي رفعَتَها قد تبقى في التخزين حتى 30 يوماً كحد أقصى ثم تُمسح، ويمكنك طلب إزالتها فوراً بمراسلتنا. سجلات المكالمات (الطرفان والحالة والمدة، دون أي تسجيل صوتي) تُحفظ حتى 90 يوماً من تاريخ المكالمة. البلاغات المقدَّمة بحقك أو منك تُحفظ كدليل لحماية المستخدمين حتى 180 يوماً من إغلاق البلاغ، وإن حُذف الحساب قبل الإغلاق فحتى 180 يوماً من الحذف كحد أقصى. عدّاد حصة المساعد اليومي (بصمة مشفّرة دون نصوص) ينتهي تلقائياً خلال يومين كحد أقصى.
 
-طلب الحذف دون التطبيق: إن لم تستطع الدخول إلى التطبيق، راسلنا على البريد أدناه بعنوان «طلب حذف حساب» مع اسمك المسجّل ورقمك الشخصي (وأي دليل أنك صاحب الحساب)، وسنحذفه خلال مدة معقولة.
+طلب الحذف دون التطبيق: إن لم تستطع الدخول إلى التطبيق، راسلنا على البريد أدناه بعنوان «طلب حذف حساب» مع اسمك المسجّل ورقمك الشخصي (وأي دليل أنك صاحب الحساب)، وسنحذفه خلال 30 يوماً كحد أقصى بعد التحقق من ملكية الحساب. صفحة حذف الحساب: https://ath4u8.github.io/shlonkum-privacy/delete-account.html
 
 7. الاحتفاظ بالبيانات
 
-نحتفظ ببياناتك ما دام حسابك قائماً. وتُحذف سجلات محاولات الدخول وإنشاء الحسابات المؤقتة تلقائياً خلال يوم.
+نحتفظ ببياناتك ما دام حسابك قائماً. وتُحذف سجلات محاولات الدخول وإنشاء الحسابات المؤقتة تلقائياً خلال يوم. سجلات المكالمات الوصفية تُحفظ حتى 90 يوماً من تاريخ المكالمة، والبلاغات حتى 180 يوماً من إغلاقها، وعدّاد حصة المساعد اليومي ينتهي تلقائياً خلال يومين كحد أقصى. وبعد حذف الحساب قد تبقى الصور والملفات المرفوعة في التخزين حتى 30 يوماً كحد أقصى ثم تُمسح (انظر البند 6).
 
 8. الأطفال
 
@@ -102,7 +102,7 @@
 
 Privacy Policy – Shlonkom Chat
 
-Last updated: 20 December 2026 · Developer: Atheer Sami
+Last updated: 1 January 2027 · Developer: Atheer Sami
 
 This page explains what data the “Shlonkom Chat” app collects, why, and how you control it. By using the app you agree to what is described here.
 
@@ -118,7 +118,7 @@ Content you send: text messages, images, files, and audio/video attachments in p
 
 Voice messages: if you record a voice message, the app asks for the microphone permission. It records only while you press the record button inside a chat. The recording is sent to the person you message and stored like other attachments; nothing is recorded in the background.
 
-Voice calls: when you make a call the app asks for the microphone permission, which is used only for the duration of the call. Call audio travels directly between the two phones (WebRTC) and is never recorded or stored on any server. Google STUN servers are used only to establish the connection. The server stores only a description of the call (participants, status and ring duration) to manage connection state and notifications. Incoming call notifications may appear full-screen on a dedicated notification channel.
+Voice calls: when you make a call the app asks for the microphone permission, which is used only for the duration of the call. Call audio is encrypted (WebRTC) and travels directly between the two phones where possible; when a direct connection is not possible it may pass through a Cloudflare TURN relay server. In both cases the audio is never recorded or stored. Google and Cloudflare STUN servers are used to establish the connection, and the server stores only the call description, connection signals and status (participants, status and ring duration) to manage the connection and notifications. Incoming call notifications may appear full-screen on a dedicated notification channel.
 
 Relationships and activity: your friends list, groups you belong to, game challenges and moves, and the list of users you have blocked.
 
@@ -128,9 +128,9 @@ Technical data: a device registration token used for push notifications, and a l
 
 Device identifier: when you create a new account, the app sends your phone’s Android ID. We store it on the server only as a one-way cryptographic hash (SHA-256), never the original value, and use it solely to limit the number of new accounts per phone (3) and to prevent abuse.
 
-AI assistant 🧝: when you chat with the built-in assistant, your message is sent via a Cloudflare relay to an external AI service (Groq, Inc. — USA) to generate the reply; only the text of your message is sent. The assistant chat history is stored on your phone only and is deleted automatically after 24 hours; it is not stored on the server. A daily counter (without message texts) is kept to enforce the 10-messages-per-day limit.
+AI assistant 🧝: when you chat with the built-in assistant, your message and the last 6 messages of your assistant chat history are sent via a Cloudflare relay to an external AI service (Groq, Inc. — USA) to generate the reply. The assistant chat history is stored on your phone only and is deleted automatically after 24 hours; it is not stored on the server. A daily counter (without message texts) is kept to enforce the 10-messages-per-day limit.
 
-Service tools: some tools send a request to an external service to fetch a result only: Translate (sends the text to Google Translate), Weather (sends coordinates to Open-Meteo), city name (BigDataCloud), and exchange rates (open.er-api.com). We never send them your identity, chats or contacts.
+Service tools: some tools send a request to an external service to fetch a result only: Translate (sends the text to Google Translate), Weather (sends coordinates to Open-Meteo), city name (BigDataCloud), and exchange rates (open.er-api.com). We never send them your identity, chats or contacts. When a YouTube video link is sent in a chat, its thumbnail is loaded from YouTube servers (i.ytimg.com) to show a link preview, and Google may then receive your device IP address.
 
 Advertising: the app shows ads through Google AdMob inside all games, plus an interstitial ad when leaving some screens. Before personalized ads are shown, a consent form (UMP) may appear letting you set your ad choices under the EU GDPR; you can change your choice anytime from the app menu (“Ad privacy options”). Google and its partners collect device information, the Advertising ID, IP address and your interaction with ads in order to serve and measure ads and prevent fraud, under Google’s advertising policies. You can reset your advertising ID or opt out of ad personalization in your phone settings (Settings → Google → Ads).
 
@@ -140,7 +140,7 @@ Location: the app asks for the location permission only when you use the Weather
 
 To run the app: sign-in, sending and receiving messages, showing friends, groups and games, and account recovery.
 
-To send notifications about new messages and incoming calls. Message notifications do not contain the message text.
+To send notifications about new messages and incoming calls via Firebase Cloud Messaging. The notification title is the sender name (plus the group name for group notifications) and its data includes the sender personal number and, where relevant, the group identifier; notifications do not contain the message text.
 
 To keep users safe: reviewing reports, banning abusive accounts, limiting accounts per phone and preventing abuse.
 
@@ -158,9 +158,9 @@ Data is stored on Supabase servers (database and file storage) in Frankfurt, Ger
 
 Messages are protected by server-side access rules so that other app users cannot read your conversations. Messages are not end-to-end encrypted, so the service operator can technically access them through the database admin console. We do so only when necessary (for example, to review a report or to meet a legal obligation).
 
-Images and files: images and files sent in chats are stored at web addresses, and anyone who has the exact link can open them without signing in. Do not send images or files you do not want others to see.
+Images and files: media and files sent in chats are stored in private storage buckets and can only be opened through short-lived signed links (10 minutes) issued to the conversation participants or group members. Media is not end-to-end encrypted, and the service operator can technically access it when necessary, as with messages.
 
-Voice calls: call audio travels directly between the two phones, never through any of our servers, and is never recorded; nobody — including the service operator — can hear the call content.
+Voice calls: call audio is encrypted with WebRTC and travels directly between the two phones or through a TURN relay server when needed, and is never recorded; nobody — including the service operator — can hear the call content.
 
 5. Content, reporting and blocking
 
@@ -178,13 +178,13 @@ Groups you created, together with all their messages.
 
 Your game challenges, block lists, registered notification devices, and the device hash linked to your account.
 
-What may remain: images and files you uploaded may stay in storage for a limited time after deletion; you can ask us to remove them by email. Reports filed about you or by you are kept as evidence to protect users.
+What may remain temporarily after account deletion: images and files you uploaded may stay in storage for up to 30 days at most and are then erased; you can ask us to remove them immediately by email. Call records (participants, status and duration, with no audio recording) are kept for up to 90 days from the call date. Reports filed about you or by you are kept as evidence to protect users for up to 180 days after the report is closed, or, if the account is deleted before closure, up to 180 days after deletion at most. The daily AI-assistant counter (a one-way hash, without message texts) expires automatically within 2 days at most.
 
-Requesting deletion without the app: if you cannot open the app, email us at the address below with the subject “Account deletion request”, including your registered name and personal number (and any proof the account is yours), and we will delete it within a reasonable time.
+Requesting deletion without the app: if you cannot open the app, email us at the address below with the subject “Account deletion request”, including your registered name and personal number (and any proof the account is yours), and we will delete it within 30 days at most after verifying account ownership. Account deletion page: https://ath4u8.github.io/shlonkum-privacy/delete-account.html
 
 7. Retention
 
-We keep your data while your account exists. Temporary sign-in-attempt and sign-up logs are deleted automatically within one day.
+We keep your data while your account exists. Temporary sign-in-attempt and sign-up logs are deleted automatically within one day. Call metadata records are kept for up to 90 days from the call date, reports for up to 180 days after they are closed, and the daily AI-assistant counter expires automatically within 2 days at most. After account deletion, uploaded images and files may remain in storage for up to 30 days at most and are then erased (see section 6).
 
 8. Children
 
