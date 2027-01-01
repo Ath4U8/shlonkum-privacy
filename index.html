@@ -38,7 +38,7 @@
 
 تشغيل التطبيق: تسجيل الدخول، وإرسال الرسائل واستلامها، وعرض الأصدقاء والمجموعات والألعاب، واسترداد الحساب.
 
-إرسال إشعارات الرسائل الجديدة والمكالمات الواردة عبر Firebase Cloud Messaging. عنوان الإشعار اسم المرسل، وبياناته رقمه الشخصي ومعرّف المجموعة عند الحاجة؛ لا يحتوي الإشعار على نص الرسالة.
+إرسال إشعارات الرسائل الجديدة والمكالمات الواردة عبر Firebase Cloud Messaging. عنوان الإشعار اسم المرسل (واسم المجموعة في إشعارات المجموعات)، وبياناته رقمه الشخصي ومعرّف المجموعة عند الحاجة؛ لا يحتوي الإشعار على نص الرسالة.
 
 حماية المستخدمين: مراجعة البلاغات، وحظر الحسابات المخالفة، وتحديد عدد الحسابات لكل هاتف، ومنع إساءة الاستخدام.
 
@@ -76,13 +76,13 @@
 
 تحديات الألعاب الخاصة بك، وقوائم الحظر، وأجهزتك المسجَّلة للإشعارات، وبصمة جهازك المرتبطة بحسابك.
 
-ما قد يبقى: الصور والملفات التي رفعَتَها قد تبقى في التخزين مدة محدودة بعد حذف الحساب، ويمكنك طلب إزالتها بمراسلتنا. وتُحفظ البلاغات المقدَّمة بحقك أو منك كدليل لحماية المستخدمين.
+ما قد يبقى مؤقتاً بعد حذف الحساب: الصور والملفات التي رفعَتَها قد تبقى في التخزين حتى 30 يوماً كحد أقصى ثم تُمسح، ويمكنك طلب إزالتها فوراً بمراسلتنا. سجلات المكالمات (الطرفان والحالة والمدة، دون أي تسجيل صوتي) تُحفظ حتى 90 يوماً من تاريخ المكالمة. البلاغات المقدَّمة بحقك أو منك تُحفظ كدليل لحماية المستخدمين حتى 180 يوماً من إغلاق البلاغ، وإن حُذف الحساب قبل الإغلاق فحتى 180 يوماً من الحذف كحد أقصى. عدّاد حصة المساعد اليومي (بصمة مشفّرة دون نصوص) ينتهي تلقائياً خلال يومين كحد أقصى.
 
 طلب الحذف دون التطبيق: إن لم تستطع الدخول إلى التطبيق، راسلنا على البريد أدناه بعنوان «طلب حذف حساب» مع اسمك المسجّل ورقمك الشخصي (وأي دليل أنك صاحب الحساب)، وسنحذفه خلال 30 يوماً كحد أقصى بعد التحقق من ملكية الحساب. صفحة حذف الحساب: https://ath4u8.github.io/shlonkum-privacy/delete-account.html
 
 7. الاحتفاظ بالبيانات
 
-نحتفظ ببياناتك ما دام حسابك قائماً. وتُحذف سجلات محاولات الدخول وإنشاء الحسابات المؤقتة تلقائياً خلال يوم.
+نحتفظ ببياناتك ما دام حسابك قائماً. وتُحذف سجلات محاولات الدخول وإنشاء الحسابات المؤقتة تلقائياً خلال يوم. سجلات المكالمات الوصفية تُحفظ حتى 90 يوماً من تاريخ المكالمة، والبلاغات حتى 180 يوماً من إغلاقها، وعدّاد حصة المساعد اليومي ينتهي تلقائياً خلال يومين كحد أقصى. وبعد حذف الحساب قد تبقى الصور والملفات المرفوعة في التخزين حتى 30 يوماً كحد أقصى ثم تُمسح (انظر البند 6).
 
 8. الأطفال
 
@@ -140,7 +140,7 @@ Location: the app asks for the location permission only when you use the Weather
 
 To run the app: sign-in, sending and receiving messages, showing friends, groups and games, and account recovery.
 
-To send notifications about new messages and incoming calls via Firebase Cloud Messaging. The notification title is the sender name and its data includes the sender personal number and, where relevant, the group identifier; notifications do not contain the message text.
+To send notifications about new messages and incoming calls via Firebase Cloud Messaging. The notification title is the sender name (plus the group name for group notifications) and its data includes the sender personal number and, where relevant, the group identifier; notifications do not contain the message text.
 
 To keep users safe: reviewing reports, banning abusive accounts, limiting accounts per phone and preventing abuse.
 
@@ -178,13 +178,13 @@ Groups you created, together with all their messages.
 
 Your game challenges, block lists, registered notification devices, and the device hash linked to your account.
 
-What may remain: images and files you uploaded may stay in storage for a limited time after deletion; you can ask us to remove them by email. Reports filed about you or by you are kept as evidence to protect users.
+What may remain temporarily after account deletion: images and files you uploaded may stay in storage for up to 30 days at most and are then erased; you can ask us to remove them immediately by email. Call records (participants, status and duration, with no audio recording) are kept for up to 90 days from the call date. Reports filed about you or by you are kept as evidence to protect users for up to 180 days after the report is closed, or, if the account is deleted before closure, up to 180 days after deletion at most. The daily AI-assistant counter (a one-way hash, without message texts) expires automatically within 2 days at most.
 
 Requesting deletion without the app: if you cannot open the app, email us at the address below with the subject “Account deletion request”, including your registered name and personal number (and any proof the account is yours), and we will delete it within 30 days at most after verifying account ownership. Account deletion page: https://ath4u8.github.io/shlonkum-privacy/delete-account.html
 
 7. Retention
 
-We keep your data while your account exists. Temporary sign-in-attempt and sign-up logs are deleted automatically within one day.
+We keep your data while your account exists. Temporary sign-in-attempt and sign-up logs are deleted automatically within one day. Call metadata records are kept for up to 90 days from the call date, reports for up to 180 days after they are closed, and the daily AI-assistant counter expires automatically within 2 days at most. After account deletion, uploaded images and files may remain in storage for up to 30 days at most and are then erased (see section 6).
 
 8. Children
 
